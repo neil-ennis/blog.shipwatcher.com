@@ -6,6 +6,7 @@
     { "pattern": "blog.shipwatcher.com", "custom_domain": true },
     { "pattern": "www.blog.shipwatcher.com", "custom_domain": true }
   ],
+  "previews": {},
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page",
